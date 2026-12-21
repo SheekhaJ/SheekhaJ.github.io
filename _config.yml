@@ -21,6 +21,10 @@ author:
   twitter:        'ShikhaJariwla'
   goodreads:      'sheekhajariwala'
 
+# Google Analytics 4 Measurement ID. Public by design (it appears in page HTML).
+# Only active in production builds (GitHub Pages), so local `jekyll serve` isn't tracked.
+google_analytics: G-SF71GR58Q4
+
 paginate:         5
 # paginate_path:    '/page:num'
                     # Or '/blog/page:num' if you want to move your index pages
