@@ -7,6 +7,8 @@ tags:
   - book-reviews-silicon-valley-history
   - book-reviews-journalism
   - book-reviews-non-fiction
+redirect_from:
+  - /book reviews/2020/10/23/bad-blood-review.html
 ---
 
 <a href="https://www.goodreads.com/book/show/37976541-bad-blood" style="float: left; padding-right: 20px"><img border="0" alt="Bad Blood: Secrets and Lies in a Silicon Valley Startup" src="https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1556268702l/37976541._SX98_.jpg" /></a><a href="https://www.goodreads.com/book/show/37976541-bad-blood">Bad Blood: Secrets and Lies in a Silicon Valley Startup</a> by <a href="https://www.goodreads.com/author/show/17575761.John_Carreyrou">John Carreyrou</a><br/>

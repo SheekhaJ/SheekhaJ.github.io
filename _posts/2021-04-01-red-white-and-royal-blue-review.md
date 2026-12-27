@@ -7,6 +7,8 @@ tags:
   - book-reviews-fiction
   - book-reviews-love-story
   - book-reviews-gay-romance
+redirect_from:
+  - /book reviews/2021/04/01/red-white-and-royal-blue-review.html
 ---
 
 <a href="https://www.goodreads.com/book/show/41150487-red-white-royal-blue" style="float: left; padding-right: 20px"><img border="0" alt="Red, White & Royal Blue" src="https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1566742512l/41150487._SX98_.jpg" /></a><a href="https://www.goodreads.com/book/show/41150487-red-white-royal-blue">Red, White & Royal Blue</a> by <a href="https://www.goodreads.com/author/show/17949486.Casey_McQuiston">Casey McQuiston</a><br/>

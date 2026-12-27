@@ -6,6 +6,8 @@ categories:
 tags:
   - book-reviews-timeless-classic
   - book-reviews-prose-poetry
+redirect_from:
+  - /book reviews/2021/03/28/the-prophet-review.html
 ---
 
 <a href="https://www.goodreads.com/book/show/2547.The_Prophet" style="float: left; padding-right: 20px"><img border="0" alt="The Prophet" src="https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1355046521l/2547._SY160_.jpg" /></a><a href="https://www.goodreads.com/book/show/2547.The_Prophet">The Prophet</a> by <a href="https://www.goodreads.com/author/show/6466154.Kahlil_Gibran">Kahlil Gibran</a><br/>

@@ -7,6 +7,8 @@ tags:
   - book-reviews-fiction
   - book-reviews-love-story
 last_modified_at: 2017-03-09T14:25:52-05:00
+redirect_from:
+  - /book reviews/2020/09/22/the-rosie-project-review.html
 ---
 
 <a href="https://www.goodreads.com/book/show/16181775-the-rosie-project" style="float: left; padding-right: 20px"><img border="0" alt="The Rosie Project (Don Tillman, #1)" src="https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1371651741l/16181775._SX98_.jpg" /></a><a href="https://www.goodreads.com/book/show/16181775-the-rosie-project">The Rosie Project</a> by <a href="https://www.goodreads.com/author/show/1895943.Graeme_Simsion">Graeme Simsion</a><br/>

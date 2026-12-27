@@ -7,6 +7,8 @@ tags:
   - book-reviews-fiction
   - book-reviews-suspense-thriller
   - book-reviews-psychological-thriller
+redirect_from:
+  - /book reviews/2021/03/19/the-silent-patient-review.html
 ---
 
 <a href="https://www.goodreads.com/book/show/40097951-the-silent-patient" style="float: left; padding-right: 20px"><img border="0" alt="The Silent Patient" src="https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1582759969l/40097951._SX98_.jpg" /></a><a href="https://www.goodreads.com/book/show/40097951-the-silent-patient">The Silent Patient</a> by <a href="https://www.goodreads.com/author/show/17621440.Alex_Michaelides">Alex Michaelides</a><br/>

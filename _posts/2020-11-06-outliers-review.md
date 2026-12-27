@@ -5,6 +5,8 @@ categories:
   - Book Reviews
 tags:
   - book-reviews-non-fiction
+redirect_from:
+  - /book reviews/2020/11/06/outliers-review.html
 ---
 
 <a href="https://www.goodreads.com/book/show/3228917-outliers" style="float: left; padding-right: 20px"><img border="0" alt="Outliers: The Story of Success" src="https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1344266315l/3228917._SX98_.jpg" /></a><a href="https://www.goodreads.com/book/show/3228917-outliers">Outliers: The Story of Success</a> by <a href="https://www.goodreads.com/author/show/1439.Malcolm_Gladwell">Malcolm Gladwell</a><br/>

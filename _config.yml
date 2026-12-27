@@ -4,8 +4,12 @@ highlighter:      rouge
 
 # Setup
 title:            Sheekha Jariwala
-tagline:          'My Portfolio'
-url:              http://sheekhaj.github.io
+tagline:          'Notes on software, AI and growing in tech'
+description:      >-
+  Sheekha Jariwala's blog: notes on software engineering, hands-on AI tips,
+  mentoring, growth in tech, podcasts and productivity.
+url:              https://sheekhaj.github.io
+lang:             en_US
 baseurl:          '/'
                   # the optional subpath of your site, e.g. "/blog"
                   # NB: This applies to all pages in your Jekyll site.
@@ -33,6 +37,38 @@ plugins:
   - jekyll-feed
   - jekyll-gist
   - jekyll-paginate
+  - jekyll-seo-tag       # page titles, descriptions and social share cards
+  - jekyll-sitemap       # /sitemap.xml so search engines find new posts
+  - jekyll-redirect-from # keeps old post URLs working (see redirect_from in posts)
+
+# Front matter applied to every post, so new posts only need title/categories/tags.
+# Post URLs look like /2026/12/27/my-post-title/ (pages keep their existing URLs).
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+      permalink: /:year/:month/:day/:title/
+
+# Used by jekyll-seo-tag for social cards
+social:
+  name:           Sheekha Jariwala
+  links:
+    - https://www.linkedin.com/in/sheekhajariwala/
+    - https://github.com/SheekhaJ
+    - https://twitter.com/ShikhaJariwla
+
+# Files that are part of the repo but not the published site
+exclude:
+  - README.md
+  - scripts/
+  - package.json
+  - jekyll-theme-hydeout.gemspec
+  - Gemfile
+  - Gemfile.lock
+  - vendor/
+  - node_modules/
 
 # Sidebar link settings
 sidebar_home_link:  true

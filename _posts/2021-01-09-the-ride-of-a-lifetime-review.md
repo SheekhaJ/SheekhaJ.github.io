@@ -8,6 +8,8 @@ tags:
   - book-reviews-biography
   - book-reviews-autobiography
   - book-reviews-non-fiction
+redirect_from:
+  - /book reviews/2021/01/09/the-ride-of-a-lifetime-review.html
 ---
 
 <a href="https://www.goodreads.com/book/show/44525305-the-ride-of-a-lifetime" style="float: left; padding-right: 20px"><img border="0" alt="The Ride of a Lifetime: Lessons Learned from 15 Years as CEO of the Walt Disney Company" src="https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1556036622l/44525305._SX98_.jpg" /></a><a href="https://www.goodreads.com/book/show/44525305-the-ride-of-a-lifetime">The Ride of a Lifetime: Lessons Learned from 15 Years as CEO of the Walt Disney Company</a> by <a href="https://www.goodreads.com/author/show/18981546.Robert_Iger">Robert Iger</a><br/>

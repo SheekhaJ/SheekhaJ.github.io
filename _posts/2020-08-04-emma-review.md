@@ -5,6 +5,8 @@ categories:
   - Book Reviews
 tags:
   - book-reviews-fiction
+redirect_from:
+  - /book reviews/2020/08/04/emma-review.html
 ---
 
 <a href="https://www.goodreads.com/book/show/6969.Emma" style="float: left; padding-right: 20px"><img border="0" alt="Emma" src="https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1373627931l/6969._SX98_.jpg" /></a><a href="https://www.goodreads.com/book/show/6969.Emma">Emma</a> by <a href="https://www.goodreads.com/author/show/1265.Jane_Austen">Jane Austen</a><br/>

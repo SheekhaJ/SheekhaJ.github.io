@@ -5,6 +5,8 @@ categories:
   - Productivity Blog
 tags:
   - productivity-tips
+redirect_from:
+  - /productivity blog/2020/09/30/deliberate-practice.html
 ---
 
 > Note - The statements mentioned in such quoted blocks are from the book *'So Good They Can't Ignore You'* by *Cal Newport*. Rest of the points are based on my understanding from the book. 

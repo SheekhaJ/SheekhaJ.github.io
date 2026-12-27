@@ -7,6 +7,8 @@ tags:
   - book-reviews-non-fiction
   - book-reviews-autobiography
   - book-reviews-biography
+redirect_from:
+  - /book reviews/2020/09/18/born-a-crime-review.html
 ---
 
 <a href="https://www.goodreads.com/book/show/29780253-born-a-crime" style="float: left; padding-right: 20px"><img border="0" alt="Born a Crime: Stories From a South African Childhood" src="https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1473867911l/29780253._SX98_.jpg" /></a><a href="https://www.goodreads.com/book/show/29780253-born-a-crime">Born a Crime: Stories From a South African Childhood</a> by <a href="https://www.goodreads.com/author/show/15149526.Trevor_Noah">Trevor Noah</a><br/>

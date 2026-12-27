@@ -9,6 +9,8 @@ tags:
   - book-reviews-tech-companies
   - book-reviews-autobiography
   - book-reviews-biography
+redirect_from:
+  - /book reviews/2020/09/12/hatching-twitter-review.html
 ---
 
 <a href="https://www.goodreads.com/book/show/18656827-hatching-twitter" style="float: left; padding-right: 20px"><img border="0" alt="Hatching Twitter: A True Story of Money, Power, Friendship, and Betrayal" src="https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1381332539l/18656827._SX98_.jpg" /></a>

@@ -6,6 +6,8 @@ categories:
 tags:
   - book-reviews-fiction
   - book-reviews-love-story
+redirect_from:
+  - /book reviews/2022/03/11/jane-eyre-review.html
 ---
 
 
